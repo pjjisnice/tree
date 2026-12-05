@@ -11,6 +11,9 @@
     - [连接与数据传输](无线通信/蓝牙/index.md#连接与数据传输)
     - [配对与加密](无线通信/蓝牙/index.md#配对与加密)
     - [Bluetooth Classic](无线通信/蓝牙/index.md#bluetooth-classic)
+- [软件设计](软件设计/index.md)
+  - [耦合](软件设计/index.md#耦合)
+  - [去耦](软件设计/index.md#去耦)
 
 ## 记录约定
 
